@@ -4,9 +4,4 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-bevy = "0.20.1"
-serde = { version = "1", features = ["derive"], optional = true }
-serde_json = { version = "1", optional = true }
-
-[features]
-debug = ["dep:serde", "dep:serde_json"]
+bevy = { version = "0.20.1", default-features = false, features = ["2d", "ui", "audio"] }
