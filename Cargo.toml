@@ -5,3 +5,10 @@ edition = "2024"
 
 [dependencies]
 bevy = { version = "0.20.1", default-features = false, features = ["2d", "ui", "audio"] }
+
+[profile.dev]
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 3
+debug = false
