@@ -16,9 +16,13 @@
 // U rustu delimo kod na module, pretpostavljam da moze i po folderima.
 // Treba nam neki setup sistem
 
+mod game;
 mod setup;
 use bevy::prelude::*;
 
 fn main() {
-    App::new().add_plugins(setup::SetupPlugin).run();
+    App::new()
+        .add_plugins(setup::SetupPlugin)
+        .add_plugins(game::SpawnUI)
+        .run();
 }
