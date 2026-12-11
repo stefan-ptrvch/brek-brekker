@@ -12,6 +12,7 @@ impl Plugin for SetupPlugin {
 fn setup(mut commands: Commands, mut query: Query<&mut Window>) {
     for mut window in &mut query {
         window.title = "Brek Brekker".to_string();
+        window.resizable = false;
     }
     commands.spawn(Camera2d);
 }
