@@ -12,10 +12,13 @@
 // keypress poppuje na sred ekrana i smanji se i nestane, zuckaste je boje, senf boja npr
 // na esc ide resume quit new game
 
+// Kako se struktuira jedna igrica ovog tipa?
+// U rustu delimo kod na module, pretpostavljam da moze i po folderima.
+// Treba nam neki setup sistem
+
+mod setup;
 use bevy::prelude::*;
 
 fn main() {
-    App::new()
-        .add_plugins(DefaultPlugins)
-        .run();
+    App::new().add_plugins(setup::SetupPlugin).run();
 }
